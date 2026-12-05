@@ -1,3 +1,101 @@
+# <p align="center">2.5 / Revision 14</p>
+
+***
+
+## ADDED
+- JALOD - Cyrodiil
+- JALOD - Shivering Isles
+- slowLandscapeLODGen - Terrain LOD Generator
+- LOD Seams Be Gone
+- Photo Mode
+- Reduced Power Attack Endlag
+- Fix Fingerbowl Cave Trap
+- Harvest Flora xOBSE
+- No Dog or Wolf Yelps
+- Loot Menu - NPC Targeting Optimization
+- Finesse
+- Everything Glows (and Walkable Oblivion Gates)
+- High Acrobatics Shaking Fix - Air Steering Cap
+- Inactive Window Scroll Fix
+- Custom Skill Section in MO2 - Enchanting, Unarmored, Spears, Pickpocket, and Separate Short/Long Blade and Axe Skills (all optional)
+- Baka Remastered Leveling - replacing Remastered Attributes
+- Oblivion Symphonic Variations Music Suite (optional)
+- ForgetSpell (OBSE)
+- Alex's Simple Mark and Recall Spells
+- Druid Mod Remade
+- Region Revive - Lake Rumare
+- Economy Framework
+- Enhanced Economy - Lubrons patch - edited by Dispensation - very barebones config, purely to decrease enchanted item value
+
+***
+
+## UPDATED
+- Mannimarco Revisited - Patched and Bug Fixed
+- EditorIDMapper
+- OCRAFT - Cobl Glue
+- OCRAFT - Stations for Sale
+- AddActorValues Fix
+- Crash Logger Improved
+- OCRAFT - Oblivion Crafting Framework
+- Reaction Voices (ElevenLabs)
+- OOO Enhanced
+- Citizen Empire Bank
+- Better Cities
+- Nirnroot Quest Revised
+
+***
+
+## REMOVED
+- Landscape LOD generator 5_15c - redundant
+- Evenstars Colourwheel LOD Update - redundant
+- ULP (Ultimative LOD Pack) - redundant
+- Optimized VWD - redundant
+- J3 Atlassed VWD 2 - redundant
+- J3 Atlassed VWD 2 - Shivering Isles - redundant
+- Food and Drink Quotes
+- ILOO Interior Lighting Oblivion Overhaul - causes rain in interiors and other strange weather/visual bugs
+- Remastered Attributes - replaced with Baka Remastered Leveling
+- Leveling through training only
+- Supreme Magicka - major contributor to script lag, while many features it adds are already available through av latta magicka
+- Magicka Based Enchanting Limits - redundant
+
+***
+
+## CHANGES
+- reorganized optionals section of MO2
+- controller profile now uses 360 movement from NorthernUI - disabled WalkBlessed on this profile
+- added a performance graphics option
+- better vanilla leveling is now the default leveling option
+- can now fast travel to and from the Imperial City without the black box or double load screen
+- reworks to every birthsign, for better balance and more interesting/useable/balanced effects
+- leveling up now requires sleep like in vanilla, applies to all leveling options
+- strength encumbrance multiplier reduced to 6 (was 8)
+- disabled merchant gold settings in MOO - buggy and redundant with enhanced economy
+- greatly reduced the gold cost of enchanting and spellmaking, so that these systems are more accessible earlier on in the game - magicka and access to higher level souls/soulgems should be the limiting factor
+- many abilities from Physical Techniques have been reworked for better balance within the modlist and to use effects from Av Latta Magicka where possible
+- sprinting is no longer cancelled while in the air, but no longer uses a unique animation in third person, as this could cause several bugs and allowed several exploits related to the model update
+- major skills no longer grant bonus health, magicka, or fatigue (to support the addition of custom skills which can't receive these bonuses)
+- attributes now have the same secondary effects as the remaster - strength has a minor effect on your health, agility has a minor effect on your fatigue, endurance has a minor effect on your health regeneration rate
+- the cheat death available to Orcs on a 5 minute cooldown has been replaced with a new passive ability - Bloodthirst: Restore 15 points of health when you kill an enemy.
+- sprint is no longer tied to the grab keybind, it is hardcoded to shift, or LB on controller
+- multiple changes to various combat scripts and variables to make melee combat less clunky/awkward, especially early on when attributes are low
+- joining the mages guild will no longer spam you with quest updates
+- LINK has been temporarily disabled, as it will cause crashes when leaving bank menus. I'll release a hotfix once this is resolved.
+
+
+## BUG FIXES
+- opening a bank account and speaking with a merchant will no longer prevent clicking on other mod added menus.
+- fixed an issue where the Chameleon effect from the Shadow birthsign wasn't activating on sneak attempts after the first
+- rested xp no longer applies when oblivionxp is disabled, to prevent a bug where skill values could raise exponentially quickly
+- fixed an issue in "Pitched Battle" where the quest would not proceed - my bug
+- fixed an issue in "Fiery Devotion" where the quest could not be completed without console commands - mod bug
+- fixed an issue where the Count would not have the needed dialogue topics to start "Mazoga the Orc" - not sure what the actual trigger is supposed to be, but now the dialogue topic just gets added on game start
+- fixed multiple issues in the ayleid ruins of Anutwyll, Nonungalo, and Lipsand Tarn
+- fixed landscape issue between anvil and kvatch where the order of the hour hq used to be
+- fixed skin seams with golden saint and dark seducer armor
+- removed duplicate copy of the cathedral of julianos and cathedral of stendarr that could be seen from the city exterior
+
+
 # <p align="center">2.4.3 / Revision 13</p>
 
 ***
