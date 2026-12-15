@@ -22,7 +22,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/sasquatch678/A-Painted-World/refs/heads/main/images/Oblivion%202025-09-04%2018-41-26%20-%20Copy.webp",
       "readme": "https://github.com/sasquatch678/A-Painted-World/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/A Painted World.wabbajack_f6c443fe-1608-485e-ae31-68f73c00a405",
+      "download": "https://authored-files.wabbajack.org/A Painted World.wabbajack_63fb6c95-7752-42ba-96d2-ef5aadcc33be",
       "machineURL": "APaintedWorld",
       "discordURL": "https://discord.gg/dGP9Vy7QMG",
       "websiteURL": "",
@@ -34,17 +34,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "96wGfZ3fHog=",
-      "Size": 3325349417,
-      "NumberOfArchives": 1050,
-      "SizeOfArchives": 58911461721,
-      "NumberOfInstalledFiles": 328606,
-      "SizeOfInstalledFiles": 68611672056,
-      "TotalSize": 127523133777
+      "Hash": "uYJMsSEUr7o=",
+      "Size": 3394231986,
+      "NumberOfArchives": 1052,
+      "SizeOfArchives": 58937873506,
+      "NumberOfInstalledFiles": 328671,
+      "SizeOfInstalledFiles": 68832747257,
+      "TotalSize": 127770620763
     },
-    "version": "2.5.0",
+    "version": "2.5.1",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-05T03:20:40.495116Z",
+    "dateUpdated": "2026-12-15T22:09:41.507011Z",
     "repositoryName": ""
   },
   {
