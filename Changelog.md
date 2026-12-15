@@ -1,3 +1,21 @@
+# <p align="center">2.5.1 / Revision 15</p>
+
+***
+
+## UPDATED
+- Economy Framework - Enhanced Economy Citizen Empire Bank Inventory Gold
+- EditorIDMapper
+- Simple Inheritance
+- OOO Enhanced - missing resources
+
+***
+
+## BUG FIXES
+- when playing with Better Vanilla Leveling, major skills will no longer count as two skill increases towards attribute bonuses. This is to prevent a bug where custom skills selected as a major skill would not contribute to your levelups
+- fixed an issue when using OblivionXP that prevented it from working
+- fixed landscape issues at the new priory outside the IC
+- fixed missing/broken LODs
+
 # <p align="center">2.5 / Revision 14</p>
 
 ***
