@@ -68,7 +68,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/sasquatch678/A-Painted-World---Remastered/refs/heads/main/Images/44-1745637238-495473451.webp",
       "readme": "https://github.com/sasquatch678/A-Painted-World---Remastered/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/A Painted World - Remastered.wabbajack_8ba37598-8d65-4301-aaa8-b86c312cdd46",
+      "download": "https://authored-files.wabbajack.org/A Painted World - Remastered.wabbajack_e6058996-eb46-4970-aeb3-e5bb6178760b",
       "machineURL": "APaintedWorldRemastered",
       "discordURL": "https://discord.gg/dGP9Vy7QMG",
       "websiteURL": "",
@@ -80,17 +80,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "j1xwlB9WSE0=",
-      "Size": 249754351,
+      "Hash": "jn4xV1GZotI=",
+      "Size": 249855677,
       "NumberOfArchives": 542,
-      "SizeOfArchives": 6012986481,
-      "NumberOfInstalledFiles": 7027,
-      "SizeOfInstalledFiles": 7930270046,
-      "TotalSize": 13943256527
+      "SizeOfArchives": 5808609517,
+      "NumberOfInstalledFiles": 6979,
+      "SizeOfInstalledFiles": 7726312705,
+      "TotalSize": 13534922222
     },
     "version": "1.2.3",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-26T20:00:11.3304181Z",
+    "dateUpdated": "2026-12-26T22:29:21.6154849Z",
     "repositoryName": ""
   }
 ]
